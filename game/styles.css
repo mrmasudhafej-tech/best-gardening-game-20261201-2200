@@ -1,0 +1,40 @@
+/* Sunpetal Hollow — page chrome around the canvas. The game itself
+   is drawn on the canvas; this sheet only centres it and keeps the
+   help line readable on a desktop browser. */
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #2f4a24;
+}
+
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#help {
+  margin: 6px 12px;
+  color: #eaf3df;
+  font: 13px/1.5 sans-serif;
+  text-align: center;
+}
